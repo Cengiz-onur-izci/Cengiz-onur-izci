@@ -25,11 +25,3 @@
   <img src="https://img.shields.io/badge/Unreal%20Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
-
-### 🐍 Katkı tablom
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cengiz-onur-izci/Cengiz-onur-izci/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cengiz-onur-izci/Cengiz-onur-izci/output/github-snake.svg">
-  <img alt="Katkı tablosunda gezen yılan animasyonu" src="https://raw.githubusercontent.com/Cengiz-onur-izci/Cengiz-onur-izci/output/github-snake.svg">
-</picture>
