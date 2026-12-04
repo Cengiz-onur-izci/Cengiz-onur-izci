@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=190&section=header&text=Merhaba%2C%20ben%20Cengiz%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlign=50&desc=Bilgisayar%20M%C3%BChendisli%C4%9Fi%20%C3%96%C4%9Frencisi&descAlign=50&descSize=18" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Merhaba%2C%20ben%20Cengiz%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlign=50&fontAlignY=34&desc=Bilgisayar%20M%C3%BChendisli%C4%9Fi%20%C3%96%C4%9Frencisi&descAlign=50&descAlignY=56&descSize=18" width="100%"/>
   <br>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2DD4BF&center=true&vCenter=true&width=650&lines=Bilgisayar%20M%C3%BChendisli%C4%9Fi%20%C3%96%C4%9Frencisi;Android%20%26%20Mobil%20Uygulama%20Geli%C5%9Ftirici;Oyun%20Geli%C5%9Ftirme%20%28Godot%20%C2%B7%20Unreal%29;Yapay%20Zek%C3%A2%20Destekli%20Ara%C3%A7lar" alt="Yazılan satırlar" />
 </div>
