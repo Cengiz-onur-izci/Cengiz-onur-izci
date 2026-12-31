@@ -14,7 +14,7 @@
 | **Okul** | Malatya Turgut Özal Üniversitesi · Bilgisayar Mühendisliği (3. sınıf) |
 | **Odak** | Android / mobil uygulamalar ve oyun geliştirme |
 | **İlgi Alanları** | Kotlin & Jetpack Compose, Godot, 3D modelleme, yapay zekâ destekli araçlar |
-| **Şu An** | Fırat BİLTAG Hackathon 2026'ya **PARADOX** takımıyla hazırlanıyor |
+| **Şu An** | farklı projelerde görev alıyor |
 
 <br>
 
