@@ -51,7 +51,10 @@
 
 <br>
 
+## 📊 İstatistikler & Aktivite
 <div align="center">
+  <img height="165" src="https://streak-stats.demolab.com/?user=Cengiz-onur-izci&theme=tokyonight&hide_border=true&background=0D1117&stroke=2DD4BF&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF&locale=tr" alt="Katkı serisi" />
+  <br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cengiz-onur-izci/Cengiz-onur-izci/output/github-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cengiz-onur-izci/Cengiz-onur-izci/output/github-snake.svg">
