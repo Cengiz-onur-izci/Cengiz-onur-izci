@@ -52,6 +52,12 @@
 <br>
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cengiz-onur-izci/Cengiz-onur-izci/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cengiz-onur-izci/Cengiz-onur-izci/output/github-snake.svg">
+    <img alt="Katkı tablosunda gezen yılan" src="https://raw.githubusercontent.com/Cengiz-onur-izci/Cengiz-onur-izci/output/github-snake.svg" width="100%">
+  </picture>
+  <br>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=150&section=footer" width="100%"/>
   <br>
   <b>⭐ Profilime uğradığın için teşekkürler!</b>
